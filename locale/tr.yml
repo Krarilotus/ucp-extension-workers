@@ -1,6 +1,7 @@
 ui.religion: Din
-ui.workers: İşçiler
 ui.assign-two-priests-to-churches-instead-of-one: Kiliselere bir yerine iki rahip ata
 ui.assign-two-priests-to-cathedrals-instead-of-one: Katedrallere bir yerine iki rahip ata
 tags.behavior: Davranış
 tags.economy: Ekonomi
+balance_changes: Denge değişiklikleri
+cat_workers_healing: İşçiler ve iyileştirme

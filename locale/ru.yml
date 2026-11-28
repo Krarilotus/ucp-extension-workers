@@ -1,6 +1,7 @@
 ui.religion: Религия
-ui.workers: Работники
 ui.assign-two-priests-to-churches-instead-of-one: Назначать в церкви двух священников вместо одного
 ui.assign-two-priests-to-cathedrals-instead-of-one: Назначать в соборы двух священников вместо одного
 tags.behavior: Поведение
 tags.economy: Экономика
+balance_changes: Изменения баланса
+cat_workers_healing: Работники и лечение

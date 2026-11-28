@@ -4,7 +4,7 @@ options:
 - display: GroupBox
   header: '{{ui.religion}}'
   hasHeader: false
-  category: ['{{ui.workers}}']
+  category: ['{{balance_changes}}', '{{cat_workers_healing}}']
   children:
     - url: workers.workercounts.church.value
       name: workers.workercounts.church.value
