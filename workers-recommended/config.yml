@@ -1,0 +1,16 @@
+meta:
+  version: 1.0.0
+config-sparse:
+  modules:
+    workers:
+      config:
+        workercounts:
+          church:
+            value:
+              contents:
+                suggested-value: true
+          cathedral:
+            value:
+              contents:
+                suggested-value: true
+  plugins: {}
