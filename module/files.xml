@@ -4,6 +4,5 @@
     <file src="options.yml" />
     <file src="init.lua" />
     <file src="locale" />
-    <file src="README.md" />
   </files>
 </module>

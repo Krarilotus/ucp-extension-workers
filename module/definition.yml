@@ -1,5 +1,5 @@
 name: workers
-version: 0.0.2
+version: 0.0.3
 author: gynt
 display-name: "Worker improvements"
 type: module
