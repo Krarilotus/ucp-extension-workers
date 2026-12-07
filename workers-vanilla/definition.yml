@@ -1,0 +1,20 @@
+name: workers-vanilla
+display-name: Worker improvements Vanilla
+author: gynt
+version: 1.0.1
+type: plugin
+game:
+- SHC==1.41
+- SHCE==1.41
+family:
+- name: workers
+  root: true
+  members:
+  - workers-recommended
+  default: workers-recommended
+meta:
+  version: 1.0.0
+dependencies:
+  framework: ^3.0.8
+  frontend: '>=1.0.17 <2.0.0'
+  workers: '>=0.0.2 <0.1.0'

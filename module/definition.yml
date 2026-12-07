@@ -1,7 +1,10 @@
 name: workers
-version: 0.0.1
+version: 0.0.3
 author: gynt
 display-name: "Worker improvements"
 type: module
 meta:
   version: 1.0.0
+tags:
+- behavior
+- economy
